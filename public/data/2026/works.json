@@ -1199,13 +1199,13 @@
       "idea": "今年の FOSS4G の道のりを、紙とクレヨンで手描きした地図。",
       "projects": [
         {
-          "id": "foss4g-journey",
-          "title": "FOSS4G の道のり",
+          "id": "pen-and-paper",
+          "title": "2026 My Map",
           "description": "9月に広島で開かれた FOSS4G、11月に北広島で開かれた FOSS4G Hokkaido、そして次の FOSS4G 2027（イギリス・ブリストル）。今年の FOSS4G の道のりを、紙とクレヨンで手描きした。",
           "status": "published",
-          "thumbnail": null,
-          "thumbnailAlt": null,
-          "appUrl": null,
+          "thumbnail": "images/2026/works/pen-and-paper-thumb.jpg",
+          "thumbnailAlt": "広島から北広島、ブリストルへの線を描いた手描きの地図",
+          "appUrl": "https://shinyanakashima.github.io/30daymapchallenge/images/2026/works/pen-and-paper.jpg",
           "repoUrl": null,
           "articleUrl": null,
           "videoUrl": null,
@@ -1217,13 +1217,13 @@
           "updatedAt": "2026-12-02",
           "verifiedAt": "2026-12-02",
           "en": {
-            "title": "My FOSS4G journey",
+            "title": "2026 My Map",
             "description": "FOSS4G in Hiroshima in September, FOSS4G Hokkaido in Kita-Hiroshima in November, and next, FOSS4G 2027 in Bristol, UK. This year's FOSS4G journey, drawn by hand with paper and crayons.",
             "tags": [
               "Pen & paper",
               "FOSS4G"
             ],
-            "thumbnailAlt": null
+            "thumbnailAlt": "Hand-drawn map with lines from Hiroshima to Kita-Hiroshima and on to Bristol"
           }
         }
       ],

@@ -8,7 +8,7 @@ Theme names are from [30DayMapChallenge](https://30daymapchallenge.com/#2026-the
 
 ## Screenshots
 
-All screenshots are of my own apps, resized to fit 800×600 and saved as JPEG. Each app's README has the full data credits.
+All images are of my own work: screenshots of my apps, resized to fit 800×600 and saved as JPEG, and one photo of a hand-drawn map. Each app's README has the full data credits.
 
 | File | Source | Retrieved | Data in the image |
 | --- | --- | --- | --- |
@@ -44,6 +44,7 @@ All screenshots are of my own apps, resized to fit 800×600 and saved as JPEG. E
 | `slippery-streets.jpg` | [day28-slippery-streets](https://github.com/shinyanakashima/30daymapchallenge-2026day28-slippery-streets/blob/main/docs/screenshot.png) | 2026-11-25 | MLIT Project PLATEAU Sapporo 3D city model (2020), processed; © OpenStreetMap contributors (ODbL) |
 | `pixel-hokkaido.jpg` | [day29-pixel-hokkaido](https://github.com/shinyanakashima/30daymapchallenge-2026day29-pixel-hokkaido/blob/main/docs/screenshot.png) | 2026-12-02 | GSI Elevation Tiles (DEM10B) |
 | `bosque.jpg` | [day29-bosque](https://github.com/shinyanakashima/30daymapchallenge-2026day29-bosque/blob/main/docs/screenshot.png) | 2026-12-02 | Hansen/UMD/Google/USGS/NASA Global Forest Change 2000–2024; ESA WorldCover 2021 (contains modified Copernicus Sentinel data); geoBoundaries (CC BY 4.0); Natural Earth (public domain) |
+| `pen-and-paper.jpg`, `pen-and-paper-thumb.jpg` | Photo of my own hand-drawn map | 2026-12-02 | None (drawn by hand) |
 
 ## Fonts and packages
 
