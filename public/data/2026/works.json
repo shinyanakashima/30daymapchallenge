@@ -1057,22 +1057,22 @@
           "id": "jev-hyparquet",
           "title": "Jev × Hyparquet",
           "description": "ブラウザの中で Parquet を読む Hyparquet と、判断特化型の AI モデル Jev を組み合わせる。手元のパソコンで動かす作品。",
-          "status": "building",
-          "thumbnail": null,
-          "thumbnailAlt": null,
+          "status": "published",
+          "thumbnail": "images/2026/works/jev-hyparquet.jpg",
+          "thumbnailAlt": "Jev × Hyparquetの画面",
           "appUrl": null,
           "repoUrl": "https://github.com/shinyanakashima/30daymapchallenge-2026day27-jev-hyparquet",
-          "articleUrl": null,
+          "articleUrl": "https://github.com/shinyanakashima/30daymapchallenge-2026day27-jev-hyparquet#readme",
           "videoUrl": null,
           "tags": [],
           "publishedAt": null,
-          "updatedAt": "2026-11-25",
-          "verifiedAt": "2026-11-25",
+          "updatedAt": "2026-12-02",
+          "verifiedAt": "2026-12-02",
           "en": {
             "title": "Jev × Hyparquet",
             "description": "Combining Hyparquet, which reads Parquet files in the browser, with the decision model Jev. Runs locally on your own machine.",
             "tags": [],
-            "thumbnailAlt": null
+            "thumbnailAlt": "Screenshot of Jev × Hyparquet"
           }
         }
       ],
