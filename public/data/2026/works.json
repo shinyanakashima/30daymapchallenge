@@ -1056,22 +1056,30 @@
         {
           "id": "jev-hyparquet",
           "title": "Jev × Hyparquet",
-          "description": "ブラウザの中で Parquet を読む Hyparquet と、判断特化型の AI モデル Jev を組み合わせる。手元のパソコンで動かす作品。",
+          "description": "Day 27 の Jev × GeoParquet を、ブラウザだけで動くように作り直した版。札幌と北広島の OpenStreetMap の GeoParquet を Hyparquet でブラウザが直接読み、属性に書かれていない条件（「子どもが遊べる場所」など）に合う地物を Jev に判定させる。API キーを手元に置く作りのため、自分のパソコンで動かす。",
           "status": "published",
           "thumbnail": "images/2026/works/jev-hyparquet.jpg",
           "thumbnailAlt": "Jev × Hyparquetの画面",
           "appUrl": null,
-          "repoUrl": "https://github.com/shinyanakashima/30daymapchallenge-2026day27-jev-hyparquet",
-          "articleUrl": "https://github.com/shinyanakashima/30daymapchallenge-2026day27-jev-hyparquet#readme",
+          "repoUrl": null,
+          "articleUrl": null,
           "videoUrl": null,
-          "tags": [],
+          "tags": [
+            "Hyparquet",
+            "GeoParquet",
+            "Jev"
+          ],
           "publishedAt": null,
           "updatedAt": "2026-12-02",
           "verifiedAt": "2026-12-02",
           "en": {
             "title": "Jev × Hyparquet",
-            "description": "Combining Hyparquet, which reads Parquet files in the browser, with the decision model Jev. Runs locally on your own machine.",
-            "tags": [],
+            "description": "A browser-only version of Day 27's Jev × GeoParquet. The browser reads OpenStreetMap GeoParquet for Sapporo and Kitahiroshima directly with Hyparquet, and Jev judges which features match conditions the tags don't spell out, such as \"a place where children can play\". It keeps the API key on the local machine, so it runs on your own computer.",
+            "tags": [
+              "Hyparquet",
+              "GeoParquet",
+              "Jev"
+            ],
             "thumbnailAlt": "Screenshot of Jev × Hyparquet"
           }
         }

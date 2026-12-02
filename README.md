@@ -36,7 +36,7 @@ npm run build
 該当日の `projects` に追加します。1日に複数登録できます。
 
 - `id` は年内で重複させない
-- `status` は `planned`（準備中）、`building`（制作中）、`published`（公開済み）。`published` には `appUrl` が必要
+- `status` は `planned`（準備中）、`building`（制作中）、`published`（公開済み）。リンクは `appUrl`、`articleUrl`、`videoUrl`、`repoUrl` のうち公開しているものだけを書く
 - 画像は `images/2026/works/name.jpg` のように先頭に `/` を付けずに書く
 
 追加したら `updatedAt` を更新し、`npm run plan` を実行します。一覧の再生成を忘れると `npm run build` が失敗します。
