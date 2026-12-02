@@ -1,6 +1,6 @@
 {
   "year": 2026,
-  "updatedAt": "2026-11-25",
+  "updatedAt": "2026-12-02",
   "days": [
     {
       "day": 1,
@@ -1121,11 +1121,66 @@
       "date": "2026-11-29",
       "theme": "Raster",
       "meaning": "ピクセルで何か面白いことをする。",
-      "idea": "パラグアイ、森と農地の時間旅行。同じ場所のピクセルが1985年から現在までに森から農地へ変わる様子を、土地被覆の年次データでたどる。",
-      "projects": [],
+      "idea": "ピクセルで描く2作品。国土地理院の標高データで北海道をドット絵にし、ピクセルの大きさを切り替える作品と、パラグアイで森が農地・牧草地に変わった年をピクセルごとに塗り分ける作品。",
+      "projects": [
+        {
+          "id": "pixel-hokkaido",
+          "title": "ピクセルの北海道",
+          "description": "標高を大きなピクセルに粗くして16色で塗った、ドット絵の北海道。スライダーでピクセルを16kmから細かくしていく。",
+          "status": "published",
+          "thumbnail": "images/2026/works/pixel-hokkaido.jpg",
+          "thumbnailAlt": "ピクセルの北海道の画面",
+          "appUrl": "https://shinyanakashima.github.io/30daymapchallenge-2026day29-pixel-hokkaido/",
+          "repoUrl": "https://github.com/shinyanakashima/30daymapchallenge-2026day29-pixel-hokkaido",
+          "articleUrl": null,
+          "videoUrl": null,
+          "tags": [
+            "GSI DEM"
+          ],
+          "publishedAt": null,
+          "updatedAt": "2026-12-02",
+          "verifiedAt": "2026-12-02",
+          "en": {
+            "title": "Hokkaido in pixels",
+            "description": "Hokkaido as pixel art, from elevation coarsened into large pixels and 16 colours. Shrink the pixels from 16 km with a slider.",
+            "tags": [
+              "GSI DEM"
+            ],
+            "thumbnailAlt": "Screenshot of Hokkaido in pixels"
+          }
+        },
+        {
+          "id": "bosque",
+          "title": "パラグアイ、ピクセルごとに：森から農地へ",
+          "description": "2000年に森だった約30mのピクセルを、農地や牧草地に変わった年（2001〜2024年）で塗り分ける。",
+          "status": "published",
+          "thumbnail": "images/2026/works/bosque.jpg",
+          "thumbnailAlt": "パラグアイ、ピクセルごとに：森から農地への画面",
+          "appUrl": "https://shinyanakashima.github.io/30daymapchallenge-2026day29-bosque/",
+          "repoUrl": "https://github.com/shinyanakashima/30daymapchallenge-2026day29-bosque",
+          "articleUrl": null,
+          "videoUrl": null,
+          "tags": [
+            "Global Forest Change",
+            "ESA WorldCover"
+          ],
+          "publishedAt": null,
+          "updatedAt": "2026-12-02",
+          "verifiedAt": "2026-12-02",
+          "en": {
+            "title": "Paraguay, pixel by pixel: from forest to farmland",
+            "description": "Each 30 m pixel that was forest in 2000 and is now cropland or pasture, coloured by the year it changed, from 2001 to 2024.",
+            "tags": [
+              "Global Forest Change",
+              "ESA WorldCover"
+            ],
+            "thumbnailAlt": "Screenshot of Paraguay, pixel by pixel: from forest to farmland"
+          }
+        }
+      ],
       "en": {
         "meaning": "Do something cool with pixels.",
-        "idea": "Paraguay through time: follow pixels turning from forest to farmland from 1985 to today with annual land-cover data."
+        "idea": "Two works made of pixels: Hokkaido as pixel art from GSI elevation data, and Paraguay coloured pixel by pixel by the year forest became farmland or pasture."
       }
     },
     {

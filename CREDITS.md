@@ -41,6 +41,8 @@ All screenshots are of my own apps, resized to fit 800×600 and saved as JPEG. E
 | `cuencas.jpg` | [day26-cuencas](https://github.com/shinyanakashima/30daymapchallenge-2026day26-cuencas/blob/main/docs/screenshot.png) | 2026-11-25 | HydroSHEDS HydroBASINS and HydroRIVERS (Lehner & Grill 2013); geoBoundaries (CC BY 4.0); Natural Earth (public domain) |
 | `jev-geoparquet.jpg` | [day27-jev-geoparquet](https://github.com/shinyanakashima/30daymapchallenge-2026day27-jev-geoparquet/blob/main/docs/screenshot.png) | 2026-11-25 | © OpenStreetMap contributors (ODbL); judgements by Jev (TypeSafe AI) |
 | `slippery-streets.jpg` | [day28-slippery-streets](https://github.com/shinyanakashima/30daymapchallenge-2026day28-slippery-streets/blob/main/docs/screenshot.png) | 2026-11-25 | MLIT Project PLATEAU Sapporo 3D city model (2020), processed; © OpenStreetMap contributors (ODbL) |
+| `pixel-hokkaido.jpg` | [day29-pixel-hokkaido](https://github.com/shinyanakashima/30daymapchallenge-2026day29-pixel-hokkaido/blob/main/docs/screenshot.png) | 2026-12-02 | GSI Elevation Tiles (DEM10B) |
+| `bosque.jpg` | [day29-bosque](https://github.com/shinyanakashima/30daymapchallenge-2026day29-bosque/blob/main/docs/screenshot.png) | 2026-12-02 | Hansen/UMD/Google/USGS/NASA Global Forest Change 2000–2024; ESA WorldCover 2021 (contains modified Copernicus Sentinel data); geoBoundaries (CC BY 4.0); Natural Earth (public domain) |
 
 ## Fonts and packages
 
